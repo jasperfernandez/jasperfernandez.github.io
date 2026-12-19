@@ -199,6 +199,8 @@
 }
 
 .hero__title {
+  font-size: clamp(3.25rem, 3.8vw, 4.25rem);
+  line-height: 1;
   margin-bottom: var(--space-md);
 }
 
